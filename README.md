@@ -6,6 +6,6 @@
 - 📫 How to reach me: Just say hi!
 
 ## Projects
-- [git-learning-log](https://github.com/your-github-username/git-learning-log) - A Git project tracking a learning log
+- [git-learning-log](https://github.com/adamteller/git-learning-log) - A Git project tracking a learning log
 - other-cool-stuff
 
